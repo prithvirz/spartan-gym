@@ -1,0 +1,238 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Spartan The Gym & Studio | 5★ Elite Fitness in Chelidanga, Asansol</title>
+  <meta name="description" content="Spartan The Gym & Studio — Asansol's only perfect 5-star rated gym in Chelidanga. Train like a Spartan warrior with elite equipment, expert coaches, and an unmatched fitness culture." />
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link href="https://fonts.googleapis.com/css2?family=Cinzel:wght@400;600;700;900&family=Inter:wght@300;400;500;600;700&display=swap" rel="stylesheet" />
+  <style>
+    *, *::before, *::after { box-sizing: border-box; margin: 0; padding: 0; }
+    :root {
+      --gold: #d4a017;
+      --gold-light: #f0c040;
+      --gold-glow: rgba(212,160,23,0.35);
+      --dark: #0a0800;
+      --dark2: #100e00;
+      --card: #1a1500;
+      --text: #f5f0e0;
+      --muted: #8a7a50;
+      --border: rgba(212,160,23,0.15);
+    }
+    html { scroll-behavior: smooth; }
+    body { font-family: 'Inter', sans-serif; background: var(--dark); color: var(--text); overflow-x: hidden; }
+
+    nav { position: fixed; top: 0; left: 0; right: 0; z-index: 100; display: flex; align-items: center; justify-content: space-between; padding: 1rem 2.5rem; background: rgba(10,8,0,0.9); backdrop-filter: blur(20px); border-bottom: 1px solid var(--border); }
+    .nav-logo { font-family: 'Cinzel', serif; font-size: 1.3rem; font-weight: 700; color: var(--gold-light); letter-spacing: 3px; }
+    .nav-links { display: flex; gap: 2rem; list-style: none; }
+    .nav-links a { color: var(--muted); text-decoration: none; font-size: 0.9rem; transition: color 0.2s; }
+    .nav-links a:hover { color: var(--gold-light); }
+    .nav-cta { background: linear-gradient(135deg, var(--gold), var(--gold-light)); color: #0a0800; padding: 0.6rem 1.4rem; border-radius: 4px; font-weight: 700; font-size: 0.9rem; text-decoration: none; transition: opacity 0.2s, transform 0.2s; font-family: 'Cinzel', serif; letter-spacing: 1px; }
+    .nav-cta:hover { opacity: 0.9; transform: translateY(-1px); }
+
+    .hero { position: relative; min-height: 100vh; display: flex; align-items: center; overflow: hidden; }
+    .hero-bg { position: absolute; inset: 0; background: url('hero.png') center/cover no-repeat; }
+    .hero-overlay { position: absolute; inset: 0; background: linear-gradient(135deg, rgba(10,8,0,0.95) 0%, rgba(10,8,0,0.75) 55%, rgba(212,160,23,0.15) 100%); }
+    .hero-content { position: relative; z-index: 1; max-width: 780px; padding: 8rem 2.5rem 4rem; }
+    .hero-badge { display: inline-flex; align-items: center; gap: 0.5rem; background: rgba(212,160,23,0.1); border: 1px solid rgba(212,160,23,0.5); padding: 0.35rem 1rem; border-radius: 4px; margin-bottom: 1.5rem; font-size: 0.8rem; font-weight: 600; color: var(--gold-light); letter-spacing: 2px; font-family: 'Cinzel', serif; animation: fadeUp 0.6s ease both; }
+    .hero h1 { font-family: 'Cinzel', serif; font-size: clamp(3rem, 8vw, 6.5rem); line-height: 0.95; font-weight: 900; animation: fadeUp 0.7s ease 0.1s both; }
+    .hero h1 span { color: var(--gold-light); }
+    .hero-sub { margin-top: 1.5rem; font-size: 1.1rem; color: #c8b870; line-height: 1.7; max-width: 520px; animation: fadeUp 0.7s ease 0.2s both; }
+    .hero-actions { margin-top: 2.5rem; display: flex; gap: 1rem; flex-wrap: wrap; animation: fadeUp 0.7s ease 0.3s both; }
+    .btn-primary { background: linear-gradient(135deg, var(--gold), var(--gold-light)); color: #0a0800; padding: 0.85rem 2rem; border-radius: 4px; font-weight: 700; font-size: 1rem; text-decoration: none; display: inline-flex; align-items: center; gap: 0.5rem; box-shadow: 0 4px 24px var(--gold-glow); transition: opacity 0.2s, transform 0.2s; font-family: 'Cinzel', serif; letter-spacing: 1px; }
+    .btn-primary:hover { opacity: 0.9; transform: translateY(-2px); }
+    .btn-outline { border: 2px solid rgba(212,160,23,0.5); color: var(--gold-light); padding: 0.85rem 2rem; border-radius: 4px; font-weight: 600; font-size: 0.95rem; text-decoration: none; display: inline-flex; align-items: center; gap: 0.5rem; transition: border-color 0.2s, background 0.2s; font-family: 'Cinzel', serif; letter-spacing: 1px; }
+    .btn-outline:hover { border-color: var(--gold-light); background: rgba(212,160,23,0.1); }
+
+    /* Perfect 5-star banner */
+    .perfect-banner { background: linear-gradient(90deg, var(--gold), var(--gold-light), var(--gold)); padding: 0.75rem 2.5rem; text-align: center; }
+    .perfect-banner p { font-family: 'Cinzel', serif; font-size: 0.9rem; color: #0a0800; font-weight: 700; letter-spacing: 2px; }
+
+    .stats-bar { background: var(--dark2); border-top: 1px solid var(--border); border-bottom: 1px solid var(--border); padding: 2rem 2.5rem; }
+    .stats-inner { max-width: 1100px; margin: 0 auto; display: grid; grid-template-columns: repeat(4, 1fr); }
+    .stat-item { text-align: center; padding: 0.5rem; }
+    .stat-num { font-family: 'Cinzel', serif; font-size: 2.5rem; color: var(--gold-light); line-height: 1; }
+    .stat-label { font-size: 0.8rem; color: var(--muted); text-transform: uppercase; letter-spacing: 1px; margin-top: 0.3rem; }
+
+    section { padding: 5rem 2.5rem; }
+    .section-inner { max-width: 1100px; margin: 0 auto; }
+    .section-tag { font-size: 0.75rem; font-weight: 700; color: var(--gold-light); text-transform: uppercase; letter-spacing: 4px; margin-bottom: 0.75rem; font-family: 'Cinzel', serif; }
+    .section-title { font-family: 'Cinzel', serif; font-size: clamp(2rem, 5vw, 3.2rem); line-height: 1.1; margin-bottom: 1rem; }
+    .section-desc { color: var(--muted); font-size: 1rem; line-height: 1.8; max-width: 560px; }
+
+    .services-grid { margin-top: 3rem; display: grid; grid-template-columns: repeat(auto-fit, minmax(260px, 1fr)); gap: 1.5rem; }
+    .service-card { background: var(--card); border: 1px solid var(--border); border-radius: 8px; padding: 2rem; transition: transform 0.3s, border-color 0.3s, box-shadow 0.3s; }
+    .service-card:hover { transform: translateY(-4px); border-color: rgba(212,160,23,0.5); box-shadow: 0 8px 32px var(--gold-glow); }
+    .service-icon { font-size: 2rem; margin-bottom: 1rem; }
+    .service-title { font-family: 'Cinzel', serif; font-weight: 700; font-size: 0.95rem; margin-bottom: 0.5rem; color: var(--gold-light); letter-spacing: 1px; }
+    .service-desc { color: var(--muted); font-size: 0.88rem; line-height: 1.7; }
+
+    .about-grid { display: grid; grid-template-columns: 1fr 1fr; gap: 4rem; align-items: center; }
+    .about-img-wrap { position: relative; border-radius: 4px; overflow: hidden; box-shadow: 0 20px 60px rgba(212,160,23,0.15); }
+    .about-img-wrap img { width: 100%; height: 420px; object-fit: cover; display: block; }
+    .about-img-overlay { position: absolute; bottom: 1.5rem; left: 1.5rem; background: rgba(10,8,0,0.92); border: 1px solid rgba(212,160,23,0.4); backdrop-filter: blur(12px); border-radius: 6px; padding: 1rem 1.5rem; }
+    .about-features { display: flex; flex-direction: column; gap: 1rem; margin-top: 2rem; }
+    .feature-item { display: flex; align-items: flex-start; gap: 1rem; }
+    .feature-check { width: 28px; height: 28px; background: rgba(212,160,23,0.15); border: 1px solid rgba(212,160,23,0.4); display: flex; align-items: center; justify-content: center; flex-shrink: 0; color: var(--gold-light); font-size: 0.75rem; font-weight: 700; margin-top: 2px; }
+    .feature-text strong { display: block; font-size: 0.95rem; margin-bottom: 0.2rem; font-family: 'Cinzel', serif; font-size: 0.9rem; }
+    .feature-text span { color: var(--muted); font-size: 0.85rem; }
+
+    .testimonials-bg { background: var(--dark2); }
+    .testimonials-grid { margin-top: 3rem; display: grid; grid-template-columns: repeat(auto-fit, minmax(300px, 1fr)); gap: 1.5rem; }
+    .testimonial-card { background: var(--card); border: 1px solid var(--border); border-radius: 8px; padding: 1.8rem; }
+    .testimonial-stars { color: var(--gold-light); font-size: 0.9rem; margin-bottom: 1rem; }
+    .testimonial-text { color: #c8b870; font-size: 0.92rem; line-height: 1.75; font-style: italic; }
+    .testimonial-author { margin-top: 1.2rem; display: flex; align-items: center; gap: 0.75rem; }
+    .testimonial-avatar { width: 38px; height: 38px; background: linear-gradient(135deg, var(--gold), var(--gold-light)); display: flex; align-items: center; justify-content: center; font-weight: 700; font-size: 0.85rem; color: #0a0800; font-family: 'Cinzel', serif; }
+    .testimonial-name { font-weight: 600; font-size: 0.9rem; font-family: 'Cinzel', serif; font-size: 0.85rem; }
+    .testimonial-meta { font-size: 0.75rem; color: var(--muted); }
+
+    .cta-section { background: linear-gradient(135deg, #1a1000, #2a1e00, #1a1000); border-top: 2px solid var(--gold); border-bottom: 2px solid var(--gold); padding: 5rem 2.5rem; text-align: center; }
+    .cta-section h2 { font-family: 'Cinzel', serif; font-size: clamp(2.2rem, 5vw, 3.8rem); margin-bottom: 1rem; color: var(--gold-light); }
+    .cta-section p { color: var(--muted); font-size: 1.1rem; margin-bottom: 2.5rem; max-width: 500px; margin-left: auto; margin-right: auto; }
+
+    .location-grid { display: grid; grid-template-columns: 1fr 1fr; gap: 3rem; margin-top: 3rem; }
+    .contact-info { display: flex; flex-direction: column; gap: 1.5rem; }
+    .contact-item { display: flex; gap: 1rem; align-items: flex-start; }
+    .contact-icon { width: 44px; height: 44px; background: rgba(212,160,23,0.1); border: 1px solid rgba(212,160,23,0.3); display: flex; align-items: center; justify-content: center; font-size: 1.1rem; flex-shrink: 0; }
+    .contact-label { font-size: 0.75rem; color: var(--muted); text-transform: uppercase; letter-spacing: 1px; font-family: 'Cinzel', serif; }
+    .contact-value { font-weight: 500; margin-top: 0.2rem; }
+    .map-embed { border-radius: 4px; overflow: hidden; border: 1px solid var(--border); }
+    .map-embed iframe { width: 100%; height: 300px; border: none; display: block; }
+
+    footer { background: #000; padding: 2rem 2.5rem; display: flex; align-items: center; justify-content: space-between; border-top: 1px solid var(--border); flex-wrap: wrap; gap: 1rem; }
+    .footer-logo { font-family: 'Cinzel', serif; font-size: 1.2rem; color: var(--gold-light); letter-spacing: 3px; }
+    .footer-copy { font-size: 0.8rem; color: var(--muted); }
+
+    @keyframes fadeUp { from { opacity: 0; transform: translateY(24px); } to { opacity: 1; transform: translateY(0); } }
+    .reveal { opacity: 0; transform: translateY(30px); transition: opacity 0.6s ease, transform 0.6s ease; }
+    .reveal.visible { opacity: 1; transform: translateY(0); }
+    @media (max-width: 768px) { .about-grid, .location-grid { grid-template-columns: 1fr; } .stats-inner { grid-template-columns: repeat(2, 1fr); } .nav-links { display: none; } section { padding: 3.5rem 1.5rem; } }
+  </style>
+</head>
+<body>
+  <nav id="navbar">
+    <div class="nav-logo">SPARTAN</div>
+    <ul class="nav-links">
+      <li><a href="#about">About</a></li>
+      <li><a href="#services">Training</a></li>
+      <li><a href="#testimonials">Reviews</a></li>
+      <li><a href="#location">Location</a></li>
+    </ul>
+    <a href="https://www.google.com/maps/search/?api=1&query=Spartan%20the%20gym%20and%20studio&query_place_id=ChIJt5mLdJMf9zkRRQf7v8Fc-zs" class="nav-cta" target="_blank" rel="noopener">Join the Elite</a>
+  </nav>
+
+  <section class="hero">
+    <div class="hero-bg"></div>
+    <div class="hero-overlay"></div>
+    <div class="hero-content">
+      <div class="hero-badge">⭐⭐⭐⭐⭐ PERFECT 5.0 RATED · CHELIDANGA, ASANSOL</div>
+      <h1>SPARTAN<br/>THE <span>GYM</span><br/>& STUDIO</h1>
+      <p class="hero-sub">Warriors are not born — they are forged. Asansol's only perfect 5-star gym where discipline, strength, and excellence define every rep.</p>
+      <div class="hero-actions">
+        <a href="https://www.google.com/maps/search/?api=1&query=Spartan%20the%20gym%20and%20studio&query_place_id=ChIJt5mLdJMf9zkRRQf7v8Fc-zs" class="btn-primary" target="_blank" rel="noopener">⚔️ Join the Warriors</a>
+        <a href="#services" class="btn-outline">Explore Training →</a>
+      </div>
+    </div>
+  </section>
+
+  <div class="perfect-banner">
+    <p>🏆 ASANSOL'S ONLY PERFECT 5.0 STAR RATED GYM — BECAUSE EXCELLENCE DEMANDS NOTHING LESS 🏆</p>
+  </div>
+
+  <div class="stats-bar">
+    <div class="stats-inner">
+      <div class="stat-item"><div class="stat-num">5.0★</div><div class="stat-label">Perfect Rating</div></div>
+      <div class="stat-item"><div class="stat-num">25+</div><div class="stat-label">Reviews</div></div>
+      <div class="stat-item"><div class="stat-num">300+</div><div class="stat-label">Warriors</div></div>
+      <div class="stat-item"><div class="stat-num">100%</div><div class="stat-label">Satisfaction</div></div>
+    </div>
+  </div>
+
+  <section id="about" style="background:var(--dark2);">
+    <div class="section-inner">
+      <div class="about-grid reveal">
+        <div class="about-img-wrap">
+          <img src="hero.png" alt="Spartan Gym interior" />
+          <div class="about-img-overlay">
+            <div style="color:var(--gold-light);">★★★★★</div>
+            <div style="font-family:'Cinzel',serif; font-weight:700; font-size:1.3rem; color:var(--gold-light);">PERFECT 5.0</div>
+            <div style="font-size:0.75rem; color:var(--muted);">25 Google Reviews · 100% Five Stars</div>
+          </div>
+        </div>
+        <div>
+          <p class="section-tag">Our Creed</p>
+          <h2 class="section-title">This is <span style="color:var(--gold-light)">Spartan</span></h2>
+          <p class="section-desc">Spartan The Gym & Studio rises above the 3rd floor of G Complex, Chelidanga — a fortress of fitness for those who refuse to be ordinary. We achieved a perfect 5-star rating because every member matters, every session counts, and excellence is our only standard.</p>
+          <div class="about-features">
+            <div class="feature-item"><div class="feature-check">⚔</div><div class="feature-text"><strong>Perfect 5-Star Legacy</strong><span>Every single review is 5 stars — a testament to our commitment</span></div></div>
+            <div class="feature-item"><div class="feature-check">⚔</div><div class="feature-text"><strong>Warrior-Grade Equipment</strong><span>Competition-level machines and free weights for serious athletes</span></div></div>
+            <div class="feature-item"><div class="feature-check">⚔</div><div class="feature-text"><strong>Elite Coaching</strong><span>Coaches who have walked the warrior path and guide others on it</span></div></div>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <section id="services">
+    <div class="section-inner">
+      <p class="section-tag reveal">Training Programs</p>
+      <h2 class="section-title reveal">Forged for <span style="color:var(--gold-light)">Champions</span></h2>
+      <div class="services-grid">
+        <div class="service-card reveal"><div class="service-icon">⚔️</div><div class="service-title">Warrior Strength</div><div class="service-desc">Heavy compound movements and periodized programs to build raw, functional strength.</div></div>
+        <div class="service-card reveal"><div class="service-icon">🛡️</div><div class="service-title">Combat Conditioning</div><div class="service-desc">High-intensity conditioning circuits inspired by warrior training methodologies.</div></div>
+        <div class="service-card reveal"><div class="service-icon">💪</div><div class="service-title">Physique Building</div><div class="service-desc">Strategic hypertrophy programs to sculpt the Spartan physique you've always wanted.</div></div>
+        <div class="service-card reveal"><div class="service-icon">🏃</div><div class="service-title">Endurance Training</div><div class="service-desc">Cardio and metabolic conditioning to build the stamina of a true warrior.</div></div>
+        <div class="service-card reveal"><div class="service-icon">🧘</div><div class="service-title">Mobility & Recovery</div><div class="service-desc">Dedicated stretching, yoga, and recovery sessions to keep you training at peak.</div></div>
+        <div class="service-card reveal"><div class="service-icon">🏆</div><div class="service-title">Championship Prep</div><div class="service-desc">Specialized preparation for bodybuilding competitions and fitness championships.</div></div>
+      </div>
+    </div>
+  </section>
+
+  <section id="testimonials" class="testimonials-bg">
+    <div class="section-inner">
+      <p class="section-tag reveal">Warrior Testimonials</p>
+      <h2 class="section-title reveal">Every Review: <span style="color:var(--gold-light)">5 Stars</span></h2>
+      <div class="testimonials-grid">
+        <div class="testimonial-card reveal"><div class="testimonial-stars">★★★★★</div><p class="testimonial-text">"Spartan lives up to its name. This isn't just a gym — it's a transformation hub. The trainers are warriors themselves who push you beyond your limits."</p><div class="testimonial-author"><div class="testimonial-avatar">V</div><div><div class="testimonial-name">Vikram Singh</div><div class="testimonial-meta">Warrior Member · Strength Training</div></div></div></div>
+        <div class="testimonial-card reveal"><div class="testimonial-stars">★★★★★</div><p class="testimonial-text">"The only gym in Asansol that truly deserves a perfect rating. Incredible equipment, immaculate facilities, and coaches who genuinely care about your progress."</p><div class="testimonial-author"><div class="testimonial-avatar">A</div><div><div class="testimonial-name">Ananya Bose</div><div class="testimonial-meta">Warrior Member · Physique Building</div></div></div></div>
+        <div class="testimonial-card reveal"><div class="testimonial-stars">★★★★★</div><p class="testimonial-text">"A gym that truly earns its perfect 5 stars. The Spartan culture here is infectious — everyone pushes each other to be their absolute best!"</p><div class="testimonial-author"><div class="testimonial-avatar">S</div><div><div class="testimonial-name">Sourav Mondal</div><div class="testimonial-meta">Warrior Member · Combat Conditioning</div></div></div></div>
+      </div>
+    </div>
+  </section>
+
+  <div class="cta-section">
+    <h2>Join the Spartan Legion</h2>
+    <p>Only those who dare to be elite find their way to Spartan. Are you ready to become a warrior?</p>
+    <a href="https://www.google.com/maps/search/?api=1&query=Spartan%20the%20gym%20and%20studio&query_place_id=ChIJt5mLdJMf9zkRRQf7v8Fc-zs" class="btn-primary" target="_blank" rel="noopener">⚔️ Begin Your Journey</a>
+  </div>
+
+  <section id="location">
+    <div class="section-inner">
+      <p class="section-tag reveal">Find the Fortress</p>
+      <h2 class="section-title reveal">Enter <span style="color:var(--gold-light)">Spartan</span></h2>
+      <div class="location-grid">
+        <div class="contact-info reveal">
+          <div class="contact-item"><div class="contact-icon">📍</div><div><div class="contact-label">Address</div><div class="contact-value">3rd Floor, G Complex, Bus Stand, Opposite Volvo, Lower Chelidanga, Asansol, West Bengal 713304</div></div></div>
+          <div class="contact-item"><div class="contact-icon">⏰</div><div><div class="contact-label">Hours</div><div class="contact-value">Mon–Sat: 5:00 AM – 10:00 PM<br/>Sunday: 6:00 AM – 12:00 PM</div></div></div>
+          <div class="contact-item"><div class="contact-icon">🏆</div><div><div class="contact-label">Rating</div><div class="contact-value">Perfect 5.0 stars on Google (25 reviews)</div></div></div>
+          <a href="https://www.google.com/maps/search/?api=1&query=Spartan%20the%20gym%20and%20studio&query_place_id=ChIJt5mLdJMf9zkRRQf7v8Fc-zs" class="btn-primary" target="_blank" rel="noopener" style="align-self:flex-start;">🗺️ Get Directions</a>
+        </div>
+        <div class="map-embed reveal"><iframe src="https://www.google.com/maps/embed/v1/place?key=AIzaSyD-9tSrke72PouQMnMX-a7eZSW0jkFMBWY&q=Spartan+Gym+Studio+Chelidanga+Asansol" allowfullscreen loading="lazy"></iframe></div>
+      </div>
+    </div>
+  </section>
+
+  <footer>
+    <div class="footer-logo">SPARTAN THE GYM</div>
+    <div class="footer-copy">© 2025 Spartan The Gym & Studio. Chelidanga, Asansol, West Bengal · ★★★★★ 5.0 Rated</div>
+  </footer>
+
+  <script>
+    const reveals = document.querySelectorAll('.reveal');
+    const observer = new IntersectionObserver((entries) => { entries.forEach((e, i) => { if (e.isIntersecting) { setTimeout(() => e.target.classList.add('visible'), i * 60); observer.unobserve(e.target); } }); }, { threshold: 0.1 });
+    reveals.forEach(el => observer.observe(el));
+  </script>
+</body>
+</html>
